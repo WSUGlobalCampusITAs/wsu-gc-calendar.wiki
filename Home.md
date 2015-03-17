@@ -1,4 +1,5 @@
 Calendar Converter Project
+
 Project Lead:
 * David Lystad
 
@@ -16,8 +17,6 @@ Status:
 Completed, Currently in Maintenance Stage - Though additional feature suggestions are welcome. 
 
 Project Details:
-
-Published Location - K:\COURSE DEVELOPMENT\ITA Individual Folders\Checklists\Calendar Converter\
 
 Licensed under the Apache 2.0 license. 
 
