@@ -68,7 +68,7 @@ The following are descriptions of the various design conventions used to ensure 
 Classes are defined with all of the first letters of words capitalized similar to this: class ViewModelBase
 
 2.3.3.3.	Variable Declarations
-Member variables are declared by starting with and underscore and a lower case letter, followed by a descriptive name with every other word capitalized, similar to this: int _numberOfWeeks;
+Member variables are declared by starting with and underscore and a lower case letter, followed by a descriptive name with all other words capitalized, similar to this: int _numberOfWeeks;
 
 2.3.3.4.	Property and Method Declarations
 Property and Method Declarations follow the same convention as the class declarations, except they are more descriptive, and properties should mimic the member variable they reference except the underscore and first lowercase letter. 
